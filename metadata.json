@@ -1,0 +1,6 @@
+{
+  "name": "ULTRON AI Assistant",
+  "description": "Real-time voice-to-voice AI companion with human-like contextual intelligence, vision perception, and an interactive coding workspace.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
